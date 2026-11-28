@@ -2,7 +2,7 @@
 
 5 yaşlı uşaqlar üçün Azərbaycanca öyrədici oyun. Oxumaq lazım deyil: hər şey səs və şəkillə işləyir.
 
-**Oynamaq:** https://alakbarataliyev-wq.github.io/pisik/
+**Oynamaq:** https://alakbarataliyev-wq.github.io/Pisik/
 
 ## Bölgələr
 1. Rəng meşəsi: rənglər
