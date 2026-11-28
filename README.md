@@ -11,6 +11,8 @@
 4. Danışıq kəndi: sözlər və nəzakətli ifadələr
 5. Heyvan fermasi: heyvanlar və onların səsləri
 
+Yolda maneələr var: quyular (pişik yeraltı mağaraya düşür, batutla geri çıxır), daşlı və hərəkətli platformalı çay, batutla çıxılan hündür qaya. Əşyaların bir qismi evlərin içində, sandıqlarda və mağaralardadır.
+
 Kiçik oyunlar: Yaddaş kartları, Rəngləmə. Ulduzlarla pişik üçün papaq, gül, eynək, şərf, tac açılır.
 
 ## Telefona quraşdırmaq
