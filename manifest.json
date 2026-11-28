@@ -1,0 +1,18 @@
+{
+  "name": "Pişik və Dostları",
+  "short_name": "Pişik",
+  "description": "5 yaşlı uşaqlar üçün Azərbaycanca öyrədici oyun: rənglər, saylar, hərflər, danışıq.",
+  "lang": "az",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#7cc8ff",
+  "theme_color": "#7cc8ff",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
