@@ -13,7 +13,7 @@
 
 Yolda maneələr var: quyular (pişik yeraltı mağaraya düşür, batutla geri çıxır), daşlı və hərəkətli platformalı çay, batutla çıxılan hündür qaya. Əşyaların bir qismi evlərin içində, sandıqlarda və mağaralardadır.
 
-Kiçik oyunlar: Yaddaş kartları, Rəngləmə. Ulduzlarla pişik üçün papaq, gül, eynək, şərf, tac açılır.
+Kiçik oyunlar: Yaddaş kartları, Rəngləmə, Qab yuma (pişik süngərə qabyuyan tökür, köpükləndirir, deyilən qabı götürüb yuyur, su ilə yaxalayır: boşqab, fincan, stəkan, qazan, tava). Ulduzlarla pişik üçün papaq, gül, eynək, şərf, tac açılır.
 
 ## Telefona quraşdırmaq
 - **iPhone:** Safari ilə ünvanı aç → Paylaş → "Ana ekrana əlavə et"
